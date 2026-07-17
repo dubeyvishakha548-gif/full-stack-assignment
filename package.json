@@ -1,0 +1,34 @@
+{
+  "name": "bulk-email-sender-backend",
+  "version": "3.0.0",
+  "description": "Bulk Email Sender API (Hono on Node.js) — migrated from Bun",
+  "type": "module",
+  "main": "dist/app.js",
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "start": "tsx src/app.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf uploads/* logs/* data/users.db data/scheduler.db",
+    "reset-db": "rm -f data/users.db data/scheduler.db"
+  },
+  "dependencies": {
+    "hono": "^4.6.14",
+    "@hono/node-server": "^1.13.7",
+    "better-sqlite3": "^11.7.0",
+    "nodemailer": "^6.9.16",
+    "xlsx": "^0.18.5",
+    "csv-stringify": "^6.5.2",
+    "dotenv": "^16.4.7",
+    "argon2": "^0.41.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/nodemailer": "^6.4.17",
+    "@types/better-sqlite3": "^7.6.12",
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
